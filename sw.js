@@ -3,7 +3,7 @@
  * 書架「資料」的離線快取在前端 localStorage（app.js），這裡只管殼。
  */
 
-const CACHE = 'bookshelf-v6';
+const CACHE = 'bookshelf-v7';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
